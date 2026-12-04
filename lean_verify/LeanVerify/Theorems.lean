@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms forum_reentrancy_blocked
+#print axioms forum_underpaid_rejected
+#print axioms forum_zero_owner_rejected
+#print axioms forum_mint_preserves_cap
+#print axioms forum_mint_conserves_supply_diff
+end LeanVerify
